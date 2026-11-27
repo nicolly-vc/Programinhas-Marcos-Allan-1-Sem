@@ -1,0 +1,17 @@
+n = int(input("Digite um valor para n: "))
+
+if n < 0:
+    print("Digite um número inteiro maior ou igual a 0.")
+else:
+    # Calcula os dois lados da desigualdade.
+    potencia = 2 ** n
+    sucessor = n + 1
+
+    print(f"2 elevado a {n} é {potencia}.")
+    print(f"{n} + 1 é {sucessor}.")
+
+    # Verifica se a potência é maior ou igual a n + 1.
+    if potencia >= sucessor:
+        print(f"Sim, {potencia} é maior ou igual a {sucessor}.")
+    else:
+        print(f"Não, {potencia} é menor que {sucessor}.")
