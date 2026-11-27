@@ -1,0 +1,6 @@
+soma = 0
+
+for n in range(1, 6):
+    impar = 2 * n - 1
+    soma += impar
+    print(n, soma, n ** 2)
