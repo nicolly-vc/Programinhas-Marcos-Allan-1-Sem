@@ -1,0 +1,16 @@
+def fatorial(n):
+# Caso base. O fatorial de 0 é 1.
+    if n == 0:
+        return 1
+
+# Multiplica n pelo fatorial do número anterior.
+    return n * fatorial(n - 1)
+
+
+n = int(input("Digite um valor para n: "))
+
+# Só calcula o fatorial para valores a partir de zero.
+if n < 0:
+    print("Digite um número inteiro maior ou igual a 0.")
+else:
+    print(f"O fatorial de {n} é {fatorial(n)}.")
