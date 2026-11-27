@@ -1,0 +1,18 @@
+n = int(input("Digite um valor para n: "))
+
+if n < 0:
+    print("Digite um número inteiro maior ou igual a 0.")
+else:
+    resultado = 3 ** n - 1
+
+# O operador % calcula o resto da divisão.
+    resto = resultado % 2
+
+    print(f"3 elevado a {n}, menos 1, é {resultado}.")
+    print(f"O resto da divisão por 2 é {resto}.")
+
+# Se o resto for zero, o número é divisível por 2.
+    if resto == 0:
+        print(f"{resultado} é divisível por 2.")
+    else:
+        print(f"{resultado} não é divisível por 2.")
