@@ -1,8 +1,14 @@
-n = 5
-soma = 0
+n = int(input("Digite um valor para n: "))
 
-for numero in range(1, n + 1):
-    soma += numero
+if n < 1:
+    print("Digite um número inteiro maior ou igual a 1.")
+else:
+    soma = 0
 
-formula = n * (n + 1) // 2
-print(soma == formula)  # True
+    for numero in range(1, n + 1):
+        soma += numero
+
+    formula = n * (n + 1) // 2
+
+    print(f"A soma de 1 até {n} é {soma}.")
+    print(f"Resultado pela fórmula n × (n + 1) ÷ 2: {formula}")
